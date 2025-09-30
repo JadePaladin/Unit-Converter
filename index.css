@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    width: auto;
+    text-decoration: white;
+}
+/* .dark-mode{
+  background-color: black;
+  color: white;
+} */
+#title-area{
+    margin-top: 0;
+    background-color: #6943FF;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 25px 50px;
+    align-items: center;
+}
+
+#title-text{
+    color: white;
+    font-family: "SUSE Mono", sans-serif;
+    font-optical-sizing: auto;
+    font-size:larger;
+    font-style: normal;
+    font-weight: 700;
+}
+
+#input-box{
+    color: #F4F4F4;
+    margin-bottom: 20px;
+    width: 117px;
+    height: 83px;
+    background-color: #6943FF;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding-left: 0;
+    padding-right: 0;
+    font-size: xxx-large;
+    font-weight: 600;
+    text-align: center;
+ 
+}
+
+#convert-btn{
+    background-color: #F4F4F4;
+    padding: 6px 22px;
+    border: solid #F4F4F4;
+    border-radius: 5px;
+    color: #3D3D3D;
+    font-family: "SUSE Mono", sans-serif;
+    font-size: small;
+    font-weight: 600;
+}
+
+#convert-btn:hover{
+    box-shadow: #F4F4F4 0px 0px 6px;
+    transition: ease-in 0.15s;
+    transform: scale(1.05);
+}
+
+#conversion-area{
+    /* height: auto; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #F4F4F4;
+    padding-bottom: 40px;
+}
+
+#conversion-boxes{
+    background-color: white;
+    width: 500px;
+    display: flex;
+    margin-top: 20px;
+    flex-direction: column;
+    justify-content:space-evenly;
+    align-items: center;
+    
+}
+
+#conversion-boxes:hover{
+    box-shadow: #3D3D3D 0px 0px 6px;
+    transition: ease-in-out 0.15s;
+    transform: scale(1.08);
+}
+
+.conversion-title{
+    color: #5A537B;
+    font-family: "SUSE Mono", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: small ;
+    font-weight: 500;
+}
+
+.results{
+    color: #353535;
+    font-family: "SUSE Mono", sans-serif;
+    font-optical-sizing: auto;
+    font-style: italic;
+    font-size:xx-small;
+    font-weight: 300;
+    text-align: left;
+}
